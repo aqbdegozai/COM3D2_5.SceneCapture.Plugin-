@@ -1,0 +1,1 @@
+# COM3D2_5.SceneCapture.Plugin-
