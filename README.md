@@ -33,4 +33,4 @@ CM3D2版作者 [ShinHogera氏](https://github.com/ShinHogera/CM3D2.SceneCapture.
 
 ---
 
-[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai?tab=repositories)
+[aqbdegozai のプラグイン一覧](https://github.com/aqbdegozai/COM3D2_5_StudioAssist/blob/main/PLUGINS.md)
